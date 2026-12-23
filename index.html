@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>German Ortiz Soris | Portfolio</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #1a1a1a;
+      --muted: #555555;
+      --accent: #002d72;
+      --border: #e5e7eb;
+      --card-bg: #f9fafb;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 3rem 1.5rem;
+    }
+
+    header {
+      margin-bottom: 3rem;
+      padding-bottom: 1.5rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1.05rem;
+      margin-bottom: 1rem;
+    }
+
+    nav a {
+      color: var(--accent);
+      text-decoration: none;
+      margin-right: 1.25rem;
+      font-weight: 500;
+      font-size: 0.95rem;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 3rem;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+      border-left: 3px solid var(--accent);
+      padding-left: 0.65rem;
+    }
+
+    p {
+      margin-bottom: 1rem;
+      color: var(--muted);
+    }
+
+    .project-grid {
+      display: grid;
+      gap: 1.25rem;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      margin-bottom: 0.35rem;
+    }
+
+    .card .meta {
+      font-size: 0.85rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .card a {
+      font-size: 0.9rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER: Name, headline, and top links -->
+  <header>
+    <h1>German Ortiz Soris</h1>
+    <p class="subtitle">Electrical Engineering @ Johns Hopkins University</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="resume.pdf" target="_blank">Resume</a>
+      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+    </nav>
+  </header>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <h2>About</h2>
+    <p>
+      Short 2–3 sentence intro goes here. Mention your focus areas, what kind of engineering problems you enjoy working on, and that you are seeking Summer 2027 internships.
+    </p>
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects">
+    <h2>Projects & Research</h2>
+    <div class="project-grid">
+
+      <!-- Copy and paste this <div class="card"> block to add more projects -->
+      <div class="card">
+        <h3>Project Title One</h3>
+        <div class="meta">Tools / Skills Used • Date</div>
+        <p>
+          Brief 2-sentence description of what you built or researched, the main technical challenge, and the result.
+        </p>
+        <a href="#" target="_blank">View Report / Repo →</a>
+      </div>
+
+      <div class="card">
+        <h3>Project Title Two</h3>
+        <div class="meta">Tools / Skills Used • Date</div>
+        <p>
+          Brief 2-sentence description of what you built or researched, the main technical challenge, and the result.
+        </p>
+        <a href="#" target="_blank">View Report / Repo →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>
+      Reach me at <a href="mailto:you@example.com" style="color: var(--accent);">you@example.com</a> or connect on LinkedIn.
+    </p>
+  </section>
+
+  <footer>
+    © 2026 German Ortiz Soris
+  </footer>
+
+</body>
+</html>
