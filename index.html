@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>German Ortiz Soris | Portfolio</title>
+  <title>German Ortiz Soris | Electrical Engineering Portfolio</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -25,13 +25,13 @@
       background-color: var(--bg);
       color: var(--text);
       line-height: 1.6;
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
       padding: 3rem 1.5rem;
     }
 
     header {
-      margin-bottom: 3rem;
+      margin-bottom: 2.75rem;
       padding-bottom: 1.5rem;
       border-bottom: 1px solid var(--border);
     }
@@ -62,7 +62,7 @@
     }
 
     section {
-      margin-bottom: 3rem;
+      margin-bottom: 2.75rem;
     }
 
     h2 {
@@ -74,13 +74,13 @@
     }
 
     p {
-      margin-bottom: 1rem;
+      margin-bottom: 0.85rem;
       color: var(--muted);
     }
 
-    .project-grid {
+    .grid {
       display: grid;
-      gap: 1.25rem;
+      gap: 1.15rem;
     }
 
     .card {
@@ -90,37 +90,90 @@
       padding: 1.25rem;
     }
 
-    .card h3 {
-      font-size: 1.05rem;
-      margin-bottom: 0.35rem;
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.25rem;
     }
 
-    .card .meta {
+    .card h3 {
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    .date {
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+
+    .meta {
       font-size: 0.85rem;
       color: var(--accent);
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.6rem;
       font-weight: 500;
     }
 
     .card p {
       font-size: 0.95rem;
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.6rem;
     }
 
-    .card a {
-      font-size: 0.9rem;
+    .card ul {
+      margin-left: 1.2rem;
+      margin-bottom: 0.75rem;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+
+    .card li {
+      margin-bottom: 0.3rem;
+    }
+
+    .links a {
+      font-size: 0.88rem;
       color: var(--accent);
       text-decoration: none;
       font-weight: 500;
+      margin-right: 1rem;
     }
 
-    .card a:hover {
+    .links a:hover {
       text-decoration: underline;
     }
 
+    details {
+      margin-top: 0.65rem;
+      border-top: 1px dashed var(--border);
+      padding-top: 0.6rem;
+    }
+
+    summary {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--accent);
+      cursor: pointer;
+    }
+
+    details p {
+      margin-top: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .skills-list p {
+      font-size: 0.95rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .skills-list strong {
+      color: var(--text);
+    }
+
     footer {
-      margin-top: 4rem;
-      padding-top: 1.5rem;
+      margin-top: 3.5rem;
+      padding-top: 1.25rem;
       border-top: 1px solid var(--border);
       font-size: 0.85rem;
       color: var(--muted);
@@ -129,64 +182,208 @@
 </head>
 <body>
 
-  <!-- HEADER: Name, headline, and top links -->
+  <!-- HEADER -->
   <header>
     <h1>German Ortiz Soris</h1>
-    <p class="subtitle">Electrical Engineering @ Johns Hopkins University</p>
+    <p class="subtitle">B.S. in Electrical Engineering @ Johns Hopkins University</p>
     <nav>
       <a href="#about">About</a>
-      <a href="#projects">Projects</a>
-      <a href="resume.pdf" target="_blank">Resume</a>
-      <a href="https://github.com/yourusername" target="_blank">GitHub</a>
-      <a href="https://linkedin.com/in/yourusername" target="_blank">LinkedIn</a>
+      <a href="#projects">Research & Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="Resume.pdf" target="_blank">Resume</a>
+      <a href="https://github.com/gortizs1" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/your-handle" target="_blank">LinkedIn</a>
     </nav>
   </header>
 
-  <!-- ABOUT SECTION -->
+  <!-- ABOUT -->
   <section id="about">
     <h2>About</h2>
     <p>
-      Short 2–3 sentence intro goes here. Mention your focus areas, what kind of engineering problems you enjoy working on, and that you are seeking Summer 2027 internships.
+      Electrical Engineering undergraduate at Johns Hopkins University (expected Fall 2029) and Miami Dade College alumnus (A.A. in Electrical Engineering, 4.0 GPA). I work on analog circuit design, mathematical modeling, and Python data analysis, and I am seeking Summer 2027 engineering internships or research opportunities.
     </p>
   </section>
 
-  <!-- PROJECTS SECTION -->
+  <!-- RESEARCH & PROJECTS -->
   <section id="projects">
-    <h2>Projects & Research</h2>
-    <div class="project-grid">
+    <h2>Research & Projects</h2>
+    <div class="grid">
 
-      <!-- Copy and paste this <div class="card"> block to add more projects -->
+      <!-- PROJECT 1: ECG -->
       <div class="card">
-        <h3>Project Title One</h3>
-        <div class="meta">Tools / Skills Used • Date</div>
-        <p>
-          Brief 2-sentence description of what you built or researched, the main technical challenge, and the result.
-        </p>
-        <a href="#" target="_blank">View Report / Repo →</a>
+        <div class="card-header">
+          <h3>Mastering Electronics I: ECG Circuit Design</h3>
+          <span class="date">Fall 2026</span>
+        </div>
+        <div class="meta">Breadboarding &bull; LTspice &bull; Analog Circuits &bull; LaTeX</div>
+        <ul>
+          <li>Designed, built, and tested an analog electrocardiogram (ECG) circuit on a breadboard.</li>
+          <li>Documented circuit architecture, component selection, and experimental results in a technical LaTeX report.</li>
+        </ul>
+        <div class="links">
+          <!-- Replace # with link to your PDF report or GitHub repo when ready -->
+          <a href="#" target="_blank">Report (Coming Soon)</a>
+        </div>
+        <details>
+          <summary>More details / Write-up</summary>
+          <p>
+            <!-- Expand here later: block diagram stages (band-pass filter, instrumentation amp, notch filter, gain stage), LTspice simulation notes, oscilloscope photos, and lessons learned -->
+            Add a deeper breakdown of your circuit stages, key specs, LTspice simulations, and bench testing photos here.
+          </p>
+        </details>
       </div>
 
+      <!-- PROJECT 2: arXiv Paper -->
       <div class="card">
-        <h3>Project Title Two</h3>
-        <div class="meta">Tools / Skills Used • Date</div>
-        <p>
-          Brief 2-sentence description of what you built or researched, the main technical challenge, and the result.
-        </p>
-        <a href="#" target="_blank">View Report / Repo →</a>
+        <div class="card-header">
+          <h3>Maximizing the Shadow of a Deformed Cube</h3>
+          <span class="date">Fall 2026</span>
+        </div>
+        <div class="meta">Honors Linear Algebra &bull; Mathematical Research &bull; arXiv Preprint</div>
+        <ul>
+          <li>Co-authored a mathematical research paper investigating shadow-area maximization of deformed cubes.</li>
+          <li>Published preprint on arXiv; contributed to maximizing the shadow for the symmetric family of deformed cubes.</li>
+        </ul>
+        <div class="links">
+          <!-- Replace # with your actual arXiv link -->
+          <a href="#" target="_blank">arXiv Preprint (Add Link)</a>
+        </div>
+        <details>
+          <summary>More details / Write-up</summary>
+          <p>
+            <!-- Expand here later: summary of the problem statement, your specific contribution on the symmetric family, and key plots/figures -->
+            Add a plain-English summary of the theorem, your proof approach, and any visual figures from the paper here.
+          </p>
+        </details>
+      </div>
+
+      <!-- PROJECT 3: Harvard Forest -->
+      <div class="card">
+        <div class="card-header">
+          <h3>Harvard Forest CO<sub>2</sub> Flux Analysis</h3>
+          <span class="date">Dec. 2026</span>
+        </div>
+        <div class="meta">Python &bull; NumPy &bull; Matplotlib</div>
+        <ul>
+          <li>Built a Python data pipeline with NumPy to ingest, clean, and summarize a multi-year Harvard Forest CO<sub>2</sub> flux dataset.</li>
+          <li>Quantified annual missing-data percentages and analyzed 1995&ndash;2000 seasonal carbon cycles by computing monthly flux means and generating multi-year plots in Matplotlib.</li>
+        </ul>
+        <div class="links">
+          <a href="#" target="_blank">Code / Plots (Coming Soon)</a>
+        </div>
+        <details>
+          <summary>More details / Write-up</summary>
+          <p>
+            <!-- Expand here later: mention leap-year fractional dates, NaN handling, your regression class, and embed Matplotlib PNGs -->
+            Add screenshots of your seasonal cycle and regression plots, plus a short note on how you handled missing data and leap years.
+          </p>
+        </details>
+      </div>
+
+      <!-- PROJECT 4: Moire Pattern -->
+      <div class="card">
+        <div class="card-header">
+          <h3>Moir&eacute; Pattern Analysis &mdash; Summer Research Institute</h3>
+          <span class="date">Summer 2025</span>
+        </div>
+        <div class="meta">Python &bull; Mathematical Modeling &bull; Miami Dade College</div>
+        <ul>
+          <li>Conducted physics research on Moir&eacute; interference patterns under Dr. Martinez-Celorio at Miami Dade College.</li>
+          <li>Developed mathematical models and a Python software framework to analyze interference patterns for future research.</li>
+          <li>Presented findings at the 2025 Summer Research Institute Symposium.</li>
+        </ul>
+        <div class="links">
+          <a href="#" target="_blank">Poster / Slides (Coming Soon)</a>
+        </div>
+        <details>
+          <summary>More details / Write-up</summary>
+          <p>
+            <!-- Expand here later: explain surface measurement setup, fringe analysis logic, and add your symposium poster image -->
+            Add a short overview of the optical setup, your Python framework, and a link or image of your symposium poster here.
+          </p>
+        </details>
       </div>
 
     </div>
   </section>
 
-  <!-- CONTACT SECTION -->
+  <!-- EXPERIENCE & LEADERSHIP -->
+  <section id="experience">
+    <h2>Experience & Leadership</h2>
+    <div class="grid">
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Classroom & Technology Support Technician (KIT-CATS)</h3>
+          <span class="date">Oct. 2026 &ndash; Present</span>
+        </div>
+        <div class="meta">Johns Hopkins University &bull; Baltimore, MD</div>
+        <ul>
+          <li>Troubleshoot classroom AV, projection, and IT systems for faculty and students across campus.</li>
+          <li>Maintain, test, and support instructional hardware and software.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Physics Learning and Lab Assistant</h3>
+          <span class="date">Jan. 2026 &ndash; May 2026</span>
+        </div>
+        <div class="meta">Miami Dade College &bull; Miami, FL</div>
+        <ul>
+          <li>Tutored undergraduate students in Physics, Mathematics, and Chemistry.</li>
+          <li>Prepared laboratory experiments and maintained physics lab instrumentation and equipment.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Junior Lead Instructor</h3>
+          <span class="date">Mar. 2024 &ndash; Aug. 2025</span>
+        </div>
+        <div class="meta">Mathnasium &bull; Miami, FL</div>
+        <ul>
+          <li>Managed the instructional floor, guiding K&ndash;12 students through customized mathematics curricula.</li>
+          <li>Trained junior instructors in instructional delivery and student engagement techniques.</li>
+          <li>Assisted center management with backend administration and scheduling.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Chapter President</h3>
+          <span class="date">May 2025 &ndash; May 2026</span>
+        </div>
+        <div class="meta">Phi Theta Kappa Honor Society (Beta Pi Theta Chapter) &bull; Miami, FL</div>
+        <ul>
+          <li>Led chapter meetings, campus academic events, and Honors in Action service projects.</li>
+          <li>Produced <em>The First Voice</em> podcast highlighting stories of first-generation college students.</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>Technical Skills & Languages</h2>
+    <div class="card skills-list">
+      <p><strong>Technical:</strong> LTspice, Lab Equipment &amp; Hardware Testing, Python (NumPy, Matplotlib), LaTeX / Overleaf, Microsoft Office Suite</p>
+      <p><strong>Languages:</strong> English (Fluent), Spanish (Native/Fluent), French (Intermediate / B1)</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
   <section id="contact">
     <h2>Contact</h2>
     <p>
-      Reach me at <a href="mailto:you@example.com" style="color: var(--accent);">you@example.com</a> or connect on LinkedIn.
+      Feel free to reach out at <a href="mailto:gortizs1@jh.edu" style="color: var(--accent);">gortizs1@jh.edu</a> or connect with me on LinkedIn.
     </p>
   </section>
 
   <footer>
-    © 2026 German Ortiz Soris
+    &copy; 2026 German Ortiz Soris
   </footer>
 
 </body>
