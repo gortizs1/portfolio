@@ -132,12 +132,16 @@
       margin-bottom: 0.3rem;
     }
 
+    .links {
+      margin-top: 0.4rem;
+    }
+
     .links a {
       font-size: 0.88rem;
       color: var(--accent);
       text-decoration: none;
-      font-weight: 500;
-      margin-right: 1rem;
+      font-weight: 600;
+      margin-right: 1.1rem;
     }
 
     .links a:hover {
@@ -145,9 +149,9 @@
     }
 
     details {
-      margin-top: 0.65rem;
+      margin-top: 0.75rem;
       border-top: 1px dashed var(--border);
-      padding-top: 0.6rem;
+      padding-top: 0.65rem;
     }
 
     summary {
@@ -157,9 +161,37 @@
       cursor: pointer;
     }
 
-    details p {
+    details p, details ul {
       margin-top: 0.5rem;
       font-size: 0.9rem;
+    }
+
+    .plot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.85rem;
+    }
+
+    .plot-grid figure {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.5rem;
+    }
+
+    .plot-grid img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 4px;
+    }
+
+    .plot-grid figcaption {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 0.35rem;
+      text-align: center;
     }
 
     .skills-list p {
@@ -189,7 +221,7 @@
     <nav>
       <a href="#about">About</a>
       <a href="#projects">Research & Projects</a>
-      <a href="#experience">Experience</a>
+      <a href="#experience">Experience & Leadership</a>
       <a href="#skills">Skills</a>
       <a href="Resume.pdf" target="_blank">Resume</a>
       <a href="https://github.com/gortizs1" target="_blank">GitHub</a>
@@ -213,24 +245,26 @@
       <!-- PROJECT 1: ECG -->
       <div class="card">
         <div class="card-header">
-          <h3>Mastering Electronics I: ECG Circuit Design</h3>
+          <h3>Mastering Electronics I: Analog ECG Circuit Design</h3>
           <span class="date">Fall 2026</span>
         </div>
         <div class="meta">Breadboarding &bull; LTspice &bull; Analog Circuits &bull; LaTeX</div>
         <ul>
-          <li>Designed, built, and tested an analog electrocardiogram (ECG) circuit on a breadboard.</li>
-          <li>Documented circuit architecture, component selection, and experimental results in a technical LaTeX report.</li>
+          <li>Designed, simulated in LTspice, and breadboard-tested a 4-stage analog electrocardiogram (ECG) front-end using a single LM348 quad op-amp IC.</li>
+          <li>Achieved 56.5 dB full-system passband gain and &gt;75 dB relative suppression at 60 Hz, documented in a technical LaTeX report.</li>
         </ul>
         <div class="links">
-          <!-- Replace # with link to your PDF report or GitHub repo when ready -->
-          <a href="#" target="_blank">Report (Coming Soon)</a>
+          <a href="ecg-report.pdf" target="_blank">Read Technical Report (PDF) &rarr;</a>
         </div>
         <details>
-          <summary>More details / Write-up</summary>
-          <p>
-            <!-- Expand here later: block diagram stages (band-pass filter, instrumentation amp, notch filter, gain stage), LTspice simulation notes, oscilloscope photos, and lessons learned -->
-            Add a deeper breakdown of your circuit stages, key specs, LTspice simulations, and bench testing photos here.
-          </p>
+          <summary>Architecture &amp; Simulation Specs</summary>
+          <ul>
+            <li><strong>Block 1 &ndash; Input Band-Pass Filter:</strong> Passive RC network with 1.11 Hz to 47.4 Hz cutoffs (-3.17 dB passband gain) to reject DC offsets and high-frequency noise.</li>
+            <li><strong>Block 2 &ndash; Instrumentation Amplifier:</strong> 3-op-amp differential stage achieving 39.27 dB (91.91 V/V) gain using matched lab-kit resistors.</li>
+            <li><strong>Block 3 &ndash; 60 Hz Twin-T Notch Filter:</strong> Tuned to 60.29 Hz using 120 k&Omega; resistors and 22 nF capacitors to eliminate AC mains interference.</li>
+            <li><strong>Block 4 &ndash; Adjustable Output Gain:</strong> Non-inverting stage with a 50 k&Omega; trimmer potentiometer providing up to 20.67 dB (10.80 V/V) gain for clean oscilloscope viewing.</li>
+            <li><strong>Full-System Performance:</strong> Standalone blocks matched theory within 0.03%; cascaded full-system -3 dB cutoffs measured 1.11 Hz and 37.0 Hz in LTspice, preserving the core 1&ndash;35 Hz QRS complex.</li>
+          </ul>
         </details>
       </div>
 
@@ -240,20 +274,19 @@
           <h3>Maximizing the Shadow of a Deformed Cube</h3>
           <span class="date">Fall 2026</span>
         </div>
-        <div class="meta">Honors Linear Algebra &bull; Mathematical Research &bull; arXiv Preprint</div>
+        <div class="meta">Honors Linear Algebra &bull; Mathematical Research &bull; arXiv:2612.27117</div>
         <ul>
-          <li>Co-authored a mathematical research paper investigating shadow-area maximization of deformed cubes.</li>
-          <li>Published preprint on arXiv; contributed to maximizing the shadow for the symmetric family of deformed cubes.</li>
+          <li>Co-authored a mathematical research preprint investigating shadow-area maximization of deformed cubes.</li>
+          <li>Contributed to Part 4, analyzing and maximizing the shadow area over the symmetric family of deformed cubes.</li>
         </ul>
         <div class="links">
-          <!-- Replace # with your actual arXiv link -->
-          <a href="#" target="_blank">arXiv Preprint (Add Link)</a>
+          <a href="https://arxiv.org/abs/2612.27117" target="_blank">Read Preprint on arXiv &rarr;</a>
         </div>
         <details>
           <summary>More details / Write-up</summary>
           <p>
-            <!-- Expand here later: summary of the problem statement, your specific contribution on the symmetric family, and key plots/figures -->
-            Add a plain-English summary of the theorem, your proof approach, and any visual figures from the paper here.
+            <!-- Expand here later with a short plain-English explanation of Part 4 or key figures -->
+            Part 4 focuses on characterizing and maximizing the orthogonal projection (shadow) area for the symmetric family of deformed cubes.
           </p>
         </details>
       </div>
@@ -266,18 +299,36 @@
         </div>
         <div class="meta">Python &bull; NumPy &bull; Matplotlib</div>
         <ul>
-          <li>Built a Python data pipeline with NumPy to ingest, clean, and summarize a multi-year Harvard Forest CO<sub>2</sub> flux dataset.</li>
-          <li>Quantified annual missing-data percentages and analyzed 1995&ndash;2000 seasonal carbon cycles by computing monthly flux means and generating multi-year plots in Matplotlib.</li>
+          <li>Built a Python data pipeline with NumPy to ingest, clean, and summarize multi-year Harvard Forest CO<sub>2</sub> flux datasets, handling NaN values and leap-year fractional dates.</li>
+          <li>Quantified annual missing-data percentages, analyzed 1995&ndash;2000 seasonal carbon cycles, and implemented an object-oriented regression model to compare multi-year flux trends.</li>
         </ul>
         <div class="links">
-          <a href="#" target="_blank">Code / Plots (Coming Soon)</a>
+          <a href="projectc.py" target="_blank">View Python Script (projectc.py) &rarr;</a>
         </div>
         <details>
-          <summary>More details / Write-up</summary>
-          <p>
-            <!-- Expand here later: mention leap-year fractional dates, NaN handling, your regression class, and embed Matplotlib PNGs -->
-            Add screenshots of your seasonal cycle and regression plots, plus a short note on how you handled missing data and leap years.
-          </p>
+          <summary>View Generated Plots (5 Figures)</summary>
+          <div class="plot-grid">
+            <figure>
+              <img src="timeseries.png" alt="Harvard Forest CO2 Flux Time Series" />
+              <figcaption>CO<sub>2</sub> Flux Time Series</figcaption>
+            </figure>
+            <figure>
+              <img src="missingdata.png" alt="Annual Missing Data Percentages" />
+              <figcaption>Annual Missing Data</figcaption>
+            </figure>
+            <figure>
+              <img src="monthlyflux.png" alt="1995-2000 Monthly Seasonal Flux" />
+              <figcaption>Monthly Seasonal Carbon Cycles</figcaption>
+            </figure>
+            <figure>
+              <img src="avgflux.png" alt="Yearly Average Carbon Flux" />
+              <figcaption>Yearly Average Flux</figcaption>
+            </figure>
+            <figure>
+              <img src="modelcomparison.png" alt="Regression Model Comparison" />
+              <figcaption>Regression Model Comparison</figcaption>
+            </figure>
+          </div>
         </details>
       </div>
 
@@ -293,14 +344,11 @@
           <li>Developed mathematical models and a Python software framework to analyze interference patterns for future research.</li>
           <li>Presented findings at the 2025 Summer Research Institute Symposium.</li>
         </ul>
-        <div class="links">
-          <a href="#" target="_blank">Poster / Slides (Coming Soon)</a>
-        </div>
         <details>
           <summary>More details / Write-up</summary>
           <p>
-            <!-- Expand here later: explain surface measurement setup, fringe analysis logic, and add your symposium poster image -->
-            Add a short overview of the optical setup, your Python framework, and a link or image of your symposium poster here.
+            <!-- Upload your poster/slides later and link them here -->
+            Add a short overview of the optical surface-measurement setup, your Python framework, and your symposium poster here when ready.
           </p>
         </details>
       </div>
@@ -327,6 +375,22 @@
 
       <div class="card">
         <div class="card-header">
+          <h3>Chapter President &amp; Honors in Action Lead</h3>
+          <span class="date">May 2025 &ndash; May 2026</span>
+        </div>
+        <div class="meta">Phi Theta Kappa Honor Society (Beta Pi Theta Chapter) &bull; Miami, FL</div>
+        <ul>
+          <li>Led the Beta Pi Theta chapter to Distinguished Chapter status, ranking <strong>5th of 80 chapters statewide</strong>.</li>
+          <li>Directed the chapter's <strong>Honors in Action (HIA)</strong> research project, earning regional and international recognition.</li>
+          <li>Produced <em>The First Voice</em> podcast (published on Spotify and MDC LibGuides) highlighting stories of first-generation college students and campus leadership.</li>
+        </ul>
+        <div class="links">
+          <a href="https://open.spotify.com/show/5w1Yun9mvSybJs8hB4jVgl?si=7f4f3f8c4f024a99" target="_blank">Listen to The First Voice on Spotify &rarr;</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
           <h3>Physics Learning and Lab Assistant</h3>
           <span class="date">Jan. 2026 &ndash; May 2026</span>
         </div>
@@ -347,18 +411,6 @@
           <li>Managed the instructional floor, guiding K&ndash;12 students through customized mathematics curricula.</li>
           <li>Trained junior instructors in instructional delivery and student engagement techniques.</li>
           <li>Assisted center management with backend administration and scheduling.</li>
-        </ul>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h3>Chapter President</h3>
-          <span class="date">May 2025 &ndash; May 2026</span>
-        </div>
-        <div class="meta">Phi Theta Kappa Honor Society (Beta Pi Theta Chapter) &bull; Miami, FL</div>
-        <ul>
-          <li>Led chapter meetings, campus academic events, and Honors in Action service projects.</li>
-          <li>Produced <em>The First Voice</em> podcast highlighting stories of first-generation college students.</li>
         </ul>
       </div>
 
